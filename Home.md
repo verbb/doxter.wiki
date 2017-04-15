@@ -1,1 +1,1 @@
-Welcome to the craft-plugin-doxter wiki!
+See [Overview](https://github.com/selvinortiz/craft-plugin-doxter/wiki/Overview)
