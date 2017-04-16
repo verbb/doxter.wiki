@@ -24,5 +24,5 @@ echo $greeting;
 > Since different syntax highlighters require slightly different markup in order to work, Doxter provides a way for you to define exactly how your code should be rendered. This is done by allowing you to define a _code block template string_ that uses the placeholders `{sourceLanguage}` and `{sourceCode}`.
 
 ```html
-    <pre><code data-language="{sourceLanguage}">{sourceCode}</code></php>
+<pre><code data-language="{sourceLanguage}">{sourceCode}</code></php>
 ```
