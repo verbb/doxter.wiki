@@ -21,18 +21,18 @@ echo $greeting;
 </pre>
 
 ## Custom Block Template String
-> Since different syntax highlighters require slightly different markup in order to work, Doxter provides a way for you to define exactly how your code should be rendered. This is done by allowing you to define a _code block template string_ that uses the placeholders `{sourceLanguage}` and `{sourceCode}`.
+> Since different syntax highlighters require slightly different markup in order to work, Doxter provides a way for you to define exactly how your code should be rendered. This is done by allowing you to define a _code block template string_ that uses the placeholders `{languageClass}` and `{sourceCode}`.
 
 Here are a few _code block template string_ examples for the syntax highlighters I use most often. Prism is currently my favorite👍
 
 ```html
 <!-- HighlightJS -->
-<pre><code class="{sourceLanguage}">{sourceCode}</code></php>
+<pre><code class="{languageClass}">{sourceCode}</code></php>
 
 <!-- RainbowJS -->
-<pre><code data-language="{sourceLanguage}">{sourceCode}</code></php>
+<pre><code data-language="{languageClass}">{sourceCode}</code></php>
 
 <!-- PrismJS -->
-<pre><code class="language-{sourceLanguage}">{sourceCode}</code></pre>
+<pre><code class="language-{languageClass}">{sourceCode}</code></pre>
 ```
 
