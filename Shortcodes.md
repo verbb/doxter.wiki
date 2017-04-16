@@ -27,7 +27,7 @@ Not a mind blowing example, we're not even saving strokes. However, this is just
 This shortcode can turn this:
 
 ```
-[vimeo src=213152344]
+[vimeo src=213152344 color=333]
 ```
 into this:
 
@@ -35,7 +35,7 @@ into this:
 <iframe
     width="560"
     height="315"
-    src="https://player.vimeo.com/video/213152344?color={{ color }}&title=Default Title&byline=Default Byline&portrait=0"
+    src="https://player.vimeo.com/video/213152344?color=333&title=Default Title&byline=Default Byline&portrait=0"
     frameborder="0"
     webkitallowfullscreen
     mozallowfullscreen
