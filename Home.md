@@ -2,3 +2,8 @@
 
 # Doxter 3 Documentation
 > Markdown Editor & Parser for Craft CMS
+
+## Install
+
+1. `composer require selvinortiz/doxter`
+2. Install from `Control Panel / Settings / Plugins`
