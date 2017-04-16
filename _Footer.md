@@ -1,5 +1,5 @@
 ## Contribute
-I love contributions from [Doxter](https://github.com/selvinortiz/craft-plugin-doxters) users.
+I love contributions from [Doxter](https://github.com/selvinortiz/craft-plugin-doxter) users.
 
 > By participating in this project, you agree to abide by the following:
 
