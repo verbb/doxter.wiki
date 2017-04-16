@@ -6,7 +6,7 @@ Doxter adds markdown editor field and an advanced markdown parsing filter.
 Craft provides a markdown filter as well and you use it like this:
 
 ```twig
-{{ `'# Markdown Rules'|markdown` }}
+{{ '# Markdown Rules'|markdown }}
 ```
 
 You can also use the shorter alias: `|md`.
@@ -14,7 +14,7 @@ You can also use the shorter alias: `|md`.
 However, Doxter goes beyond simple markdown parsing. It also provides support for *Reference Tags*, *Linkable Headers*, *Shortcodes*, and a few other things. And you use it in the same way as the Craft markdown filter.
 
 ```twig
-{{ '# Doxter Rules`|doxter }}
+{{ '# Doxter Rules'|doxter }}
 ```
 
 Because Doxter does more than just parse markdown, you have the ability to pass in an options object.

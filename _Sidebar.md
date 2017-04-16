@@ -1,4 +1,6 @@
 [Home](https://github.com/selvinortiz/craft-plugin-doxter/wiki)  
+[Usage](https://github.com/selvinortiz/craft-plugin-doxter/wiki/Usage)  
+[Options](https://github.com/selvinortiz/craft-plugin-doxter/wiki/Options)  
 [Markdown](https://github.com/selvinortiz/craft-plugin-doxter/wiki/Markdown)  
 [Shortcodes](https://github.com/selvinortiz/craft-plugin-doxter/wiki/Shortcodes)  
 [Reference Tags](https://github.com/selvinortiz/craft-plugin-doxter/wiki/Reference-Tags)  
