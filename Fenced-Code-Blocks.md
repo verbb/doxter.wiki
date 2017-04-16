@@ -1,7 +1,7 @@
-Doxter gives you the flexibility to define code blocks in the _standard_ (indented) way or _fenced_. If you "fence" your code blocks, you can specify a language identifier. Additionally, you can tell Doxter exactly how to render your code blocks for easy integration with your syntax highlighter.
+Doxter gives you the flexibility to define code blocks in the _standard_ way or _fenced_. If you _fence_ your code blocks, you can also specify a language identifier. Additionally, you can tell Doxter exactly how to render your code blocks for easy integration with your syntax highlighter.
 
 ## Standard Code Blocks
-> Standard code blocks are defined by one level (or more) of indentation to denote where the code block begins/ends
+> Standard code blocks are defined by one or more levels levels of indentation to denote where the code block begins/ends
 
 <pre>
     $greeting = 'Hello';
@@ -10,10 +10,10 @@ Doxter gives you the flexibility to define code blocks in the _standard_ (indent
 </pre>
 
 ## Fenced Code Blocks
-> Fenced code blocks use three (or five) backticks to denote where the code block begins/ends. You can also append a language identifier to the first set of backticks.
+> Fenced code blocks use three or five backticks to denote where the code block begins/ends. You can also append a language identifier to the first set of backticks.
 
 <pre>
-```lang
+```php
 $greeting = 'Hello';
 
 echo $greeting;
@@ -21,7 +21,7 @@ echo $greeting;
 </pre>
 
 ## Custom Block Template String
-> Since different syntax highlighters require slightly different markup in order to work, Doxter provides a way for you to define exactly how your code should be rendered. This is done by allowing you to define a code block _"template string"_ that uses the placeholders `{sourceLanguage}` and `{sourceCode}`.
+> Since different syntax highlighters require slightly different markup in order to work, Doxter provides a way for you to define exactly how your code should be rendered. This is done by allowing you to define a _code block template string_ that uses the placeholders `{sourceLanguage}` and `{sourceCode}`.
 
 ```html
     <pre><code data-language="{sourceLanguage}">{sourceCode}</code></php>
