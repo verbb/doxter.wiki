@@ -1,1 +1,1 @@
-[Overview](https://github.com/selvinortiz/craft-plugin-doxter/wiki/Overview)
+Currently migrating documentation from README
