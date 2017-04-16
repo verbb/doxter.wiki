@@ -23,7 +23,7 @@ echo $greeting;
 ## Custom Block Template String
 > Since different syntax highlighters require slightly different markup in order to work, Doxter provides a way for you to define exactly how your code should be rendered. This is done by allowing you to define a _code block template string_ that uses the placeholders `{sourceLanguage}` and `{sourceCode}`.
 
-Here are a few _code block template string_ examples for a few pretty good syntax highlighters.
+Here are a few _code block template string_ examples for the syntax highlighters I use most often. Prism is currently my favorite👍
 
 ```html
 <!-- HighlightJS -->
