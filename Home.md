@@ -5,5 +5,8 @@
 
 ## Install
 
-1. `composer require selvinortiz/doxter`
-2. Install from `Control Panel / Settings / Plugins`
+```bash
+$ composer require selvinortiz/doxter
+```
+
+Visit `/admin/settings/plugins*` and install Doxter.

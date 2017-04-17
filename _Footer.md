@@ -1,5 +1,7 @@
 ## Contribute
-I love feedback, feature requests, and contributions from [Doxter](https://github.com/selvinortiz/craft-plugin-doxter) users ❤️ Don't be shy and get involved 😉
+I love feedback, feature requests, and contributions from [Doxter](https://github.com/selvinortiz/craft-plugin-doxter) users ❤️
+
+Don't be shy😉
 
 > By participating on this project, either by commenting, providing feedback, reporting issues, or submitting pull requests, please abide by the following guidelines.
 
