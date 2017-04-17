@@ -9,4 +9,4 @@
 $ composer require selvinortiz/doxter
 ```
 
-Visit `/admin/settings/plugins*` and install Doxter.
+Visit `/admin/settings/plugins` and install Doxter.
