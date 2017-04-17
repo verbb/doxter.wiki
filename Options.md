@@ -39,5 +39,5 @@ Doxter provides a field and a filter that can take on custom options for parsing
 
 
 [1]:https://github.com/selvinortiz/craft-plugin-doxter/wiki/Fenced-Code-Blocks
-[2]:http://kingdesk.com/projects/php-typography
+[2]:https://github.com/michelf/php-smartypants
 [3]:https://craftcms.com/docs/reference-tags

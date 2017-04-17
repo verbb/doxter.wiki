@@ -6,4 +6,5 @@
 [Reference Tags](https://github.com/selvinortiz/craft-plugin-doxter/wiki/Reference-Tags)  
 [Linkable Headers](https://github.com/selvinortiz/craft-plugin-doxter/wiki/Linkable-Headers)  
 [Fenced Code Blocks](https://github.com/selvinortiz/craft-plugin-doxter/wiki/Fenced-Code-Blocks)  
+[Typography](https://github.com/selvinortiz/craft-plugin-doxter/wiki/Typography)  
 [Emoji 🎉](https://github.com/selvinortiz/craft-plugin-doxter/wiki/Emoji)  
