@@ -13,7 +13,7 @@ You can also use the shorter version: `|md`
 
 However, Doxter goes beyond simple markdown parsing. It also provides support for *Reference Tags*, *Linkable Headers*, *Shortcodes*, and a few other hidden gems😉 
 
-You can use the Doxter filter in the same way you use the Craft markdown filter.
+You can use the Doxter filter like this:
 
 ```twig
 {{ '# Doxter Rules'|doxter }}
