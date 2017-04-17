@@ -22,7 +22,12 @@ You can use the Doxter filter like this:
 Because Doxter does more than just parse markdown, you have the ability to pass in an options object.
 
 ```twig
-{{ '# Doxter Rules'|doxter({addHeaderAnchors: false, parseShortcodes: false}) }}
+{% set options = {
+    parseShortcodes: false,
+    addHeaderAnchors: false
+} %}
+
+{{ '# Doxter Rules'|doxter(options) }}
 ```
 
 ## Doxter Field
