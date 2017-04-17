@@ -7,4 +7,4 @@ When you insert raw emoji into the editor and save, the character has to be enco
 
 You can also use Emoji in your code blocks and Doxter will do a pretty good job at encode/decoding/flagging accordingly.
 
-Have fun🎉
+Have fun 🎉
